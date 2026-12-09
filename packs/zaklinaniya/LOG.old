@@ -1,18 +1,14 @@
-2026/11/05-11:47:12.951 6e8 Recovering log #1975
-2026/11/05-11:47:12.955 6e8 Level-0 table #1978: started
-2026/11/05-11:47:12.971 6e8 Level-0 table #1978: 1694362 bytes OK
-2026/11/05-11:47:12.973 6e8 Delete type=0 #1975
-2026/11/05-11:47:12.973 6e8 Delete type=3 #1973
-2026/11/05-11:47:13.896 4fc Compacting 1@0 + 1@1 files
-2026/11/05-11:47:13.925 4fc Generated table #1980@0: 1064 keys, 1970703 bytes
-2026/11/05-11:47:13.925 4fc Compacted 1@0 + 1@1 files => 1970703 bytes
-2026/11/05-11:47:13.926 4fc compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/11/05-11:47:13.926 4fc Delete type=2 #1976
-2026/11/05-11:47:13.926 4fc Delete type=2 #1978
-2026/11/05-15:18:19.460 4fc Level-0 table #1982: started
-2026/11/05-15:18:19.480 4fc Level-0 table #1982: 1692625 bytes OK
-2026/11/05-15:18:19.482 4fc Delete type=0 #1979
-2026/11/05-15:18:30.660 4fc Compacting 1@0 + 1@1 files
-2026/11/05-15:18:30.692 4fc Generated table #1983@0: 1090 keys, 2011037 bytes
-2026/11/05-15:18:30.692 4fc Compacted 1@0 + 1@1 files => 2011037 bytes
-2026/11/05-15:18:30.692 4fc compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/08-12:10:58.251 66b8 Recovering log #2295
+2026/12/08-12:10:58.253 66b8 Delete type=0 #2295
+2026/12/08-12:10:58.253 66b8 Delete type=3 #2294
+2026/12/08-16:14:54.990 47d4 Level-0 table #2299: started
+2026/12/08-16:14:55.007 47d4 Level-0 table #2299: 1377006 bytes OK
+2026/12/08-16:14:55.008 47d4 Delete type=0 #2297
+2026/12/08-16:16:30.327 47d4 Compacting 1@0 + 2@1 files
+2026/12/08-16:16:30.356 47d4 Generated table #2300@0: 669 keys, 2117297 bytes
+2026/12/08-16:16:30.364 47d4 Generated table #2301@0: 462 keys, 264906 bytes
+2026/12/08-16:16:30.364 47d4 Compacted 1@0 + 2@1 files => 2382203 bytes
+2026/12/08-16:16:30.364 47d4 compacted to: files[ 0 2 0 0 0 0 0 ]
+2026/12/08-16:16:30.365 47d4 Delete type=2 #2276
+2026/12/08-16:16:30.365 47d4 Delete type=2 #2277
+2026/12/08-16:16:30.366 47d4 Delete type=2 #2299
