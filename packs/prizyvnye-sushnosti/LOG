@@ -1,11 +1,15 @@
-2026/12/09-11:44:54.215 5330 Recovering log #2162
-2026/12/09-11:44:54.217 5330 Level-0 table #2164: started
-2026/12/09-11:44:54.220 5330 Level-0 table #2164: 197085 bytes OK
-2026/12/09-11:44:54.222 5330 Delete type=0 #2162
-2026/12/09-11:44:54.222 5330 Delete type=3 #2161
-2026/12/09-11:44:55.243 6634 Compacting 1@0 + 1@1 files
-2026/12/09-11:44:55.264 6634 Generated table #2166@0: 743 keys, 1304974 bytes
-2026/12/09-11:44:55.264 6634 Compacted 1@0 + 1@1 files => 1304974 bytes
-2026/12/09-11:44:55.264 6634 compacted to: files[ 0 1 0 0 0 0 0 ]
-2026/12/09-11:44:55.264 6634 Delete type=2 #2142
-2026/12/09-11:44:55.265 6634 Delete type=2 #2164
+2026/12/23-12:38:45.703 5138 Recovering log #2194
+2026/12/23-12:38:45.703 5138 Level-0 table #2197: started
+2026/12/23-12:38:45.705 5138 Level-0 table #2197: 107041 bytes OK
+2026/12/23-12:38:45.708 5138 Delete type=0 #2194
+2026/12/23-12:38:45.708 5138 Delete type=3 #2192
+2026/12/23-12:38:46.708 4cf8 Compacting 1@0 + 1@1 files
+2026/12/23-12:38:46.728 4cf8 Generated table #2199@0: 786 keys, 1367253 bytes
+2026/12/23-12:38:46.728 4cf8 Compacted 1@0 + 1@1 files => 1367253 bytes
+2026/12/23-12:38:46.729 4cf8 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/23-12:38:46.729 4cf8 Delete type=2 #2195
+2026/12/23-12:38:46.729 4cf8 Delete type=2 #2197
+2026/12/23-13:20:45.405 4cf8 Level-0 table #2201: started
+2026/12/23-13:20:45.405 4cf8 Level-0 table #2201: 0 bytes OK
+2026/12/23-13:20:45.406 4cf8 Delete type=0 #2198
+2026/12/23-13:20:45.406 4cf8 Manual compaction at level-0 from '!actors!01cjX7VfITE3DoSX' @ 72057594037927935 : 1 .. '!folders!dH9pyZjGdw9Oi5K7' @ 0 : 0; will stop at (end)

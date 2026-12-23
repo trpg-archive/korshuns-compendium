@@ -1,13 +1,19 @@
-2026/12/09-11:44:54.172 5330 Recovering log #2298
-2026/12/09-11:44:54.173 5330 Level-0 table #2303: started
-2026/12/09-11:44:54.178 5330 Level-0 table #2303: 192732 bytes OK
-2026/12/09-11:44:54.180 5330 Delete type=0 #2298
-2026/12/09-11:44:54.180 5330 Delete type=3 #2296
-2026/12/09-11:44:55.205 6634 Compacting 1@0 + 2@1 files
-2026/12/09-11:44:55.233 6634 Generated table #2305@0: 662 keys, 2117794 bytes
-2026/12/09-11:44:55.239 6634 Generated table #2306@0: 469 keys, 268568 bytes
-2026/12/09-11:44:55.239 6634 Compacted 1@0 + 2@1 files => 2386362 bytes
-2026/12/09-11:44:55.240 6634 compacted to: files[ 0 2 0 0 0 0 0 ]
-2026/12/09-11:44:55.240 6634 Delete type=2 #2300
-2026/12/09-11:44:55.241 6634 Delete type=2 #2301
-2026/12/09-11:44:55.241 6634 Delete type=2 #2303
+2026/12/23-12:38:45.650 5138 Recovering log #2344
+2026/12/23-12:38:45.651 5138 Level-0 table #2349: started
+2026/12/23-12:38:45.654 5138 Level-0 table #2349: 99342 bytes OK
+2026/12/23-12:38:45.656 5138 Delete type=0 #2344
+2026/12/23-12:38:45.657 5138 Delete type=3 #2335
+2026/12/23-13:20:45.506 4cf8 Level-0 table #2352: started
+2026/12/23-13:20:45.508 4cf8 Level-0 table #2352: 31512 bytes OK
+2026/12/23-13:20:45.508 4cf8 Delete type=0 #2350
+2026/12/23-13:20:45.515 4cf8 Manual compaction at level-0 from '!folders!7Bb7O5NA0cW0l45C' @ 72057594037927935 : 1 .. '!items.effects!zpdXEDI6D5i6R5b8.c6WUfQBfW3wfLdRd' @ 0 : 0; will stop at '!items!SSeTri07tdEEKsZY' @ 29333 : 1
+2026/12/23-13:20:45.515 4cf8 Compacting 2@0 + 2@1 files
+2026/12/23-13:20:45.540 4cf8 Generated table #2353@0: 526 keys, 2116823 bytes
+2026/12/23-13:20:45.546 4cf8 Generated table #2354@0: 628 keys, 454356 bytes
+2026/12/23-13:20:45.546 4cf8 Compacted 2@0 + 2@1 files => 2571179 bytes
+2026/12/23-13:20:45.546 4cf8 compacted to: files[ 0 2 0 0 0 0 0 ]
+2026/12/23-13:20:45.546 4cf8 Delete type=2 #2346
+2026/12/23-13:20:45.546 4cf8 Delete type=2 #2347
+2026/12/23-13:20:45.546 4cf8 Delete type=2 #2349
+2026/12/23-13:20:45.547 4cf8 Delete type=2 #2352
+2026/12/23-13:20:45.556 4cf8 Manual compaction at level-0 from '!items!SSeTri07tdEEKsZY' @ 29333 : 1 .. '!items.effects!zpdXEDI6D5i6R5b8.c6WUfQBfW3wfLdRd' @ 0 : 0; will stop at (end)

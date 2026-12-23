@@ -1,14 +1,35 @@
-2026/12/08-12:10:58.251 66b8 Recovering log #2295
-2026/12/08-12:10:58.253 66b8 Delete type=0 #2295
-2026/12/08-12:10:58.253 66b8 Delete type=3 #2294
-2026/12/08-16:14:54.990 47d4 Level-0 table #2299: started
-2026/12/08-16:14:55.007 47d4 Level-0 table #2299: 1377006 bytes OK
-2026/12/08-16:14:55.008 47d4 Delete type=0 #2297
-2026/12/08-16:16:30.327 47d4 Compacting 1@0 + 2@1 files
-2026/12/08-16:16:30.356 47d4 Generated table #2300@0: 669 keys, 2117297 bytes
-2026/12/08-16:16:30.364 47d4 Generated table #2301@0: 462 keys, 264906 bytes
-2026/12/08-16:16:30.364 47d4 Compacted 1@0 + 2@1 files => 2382203 bytes
-2026/12/08-16:16:30.364 47d4 compacted to: files[ 0 2 0 0 0 0 0 ]
-2026/12/08-16:16:30.365 47d4 Delete type=2 #2276
-2026/12/08-16:16:30.365 47d4 Delete type=2 #2277
-2026/12/08-16:16:30.366 47d4 Delete type=2 #2299
+2026/12/22-13:20:57.865 3c14 Recovering log #2334
+2026/12/22-13:20:57.875 3c14 Level-0 table #2336: started
+2026/12/22-13:20:57.883 3c14 Level-0 table #2336: 763745 bytes OK
+2026/12/22-13:20:57.885 3c14 Delete type=0 #2334
+2026/12/22-13:20:57.885 3c14 Delete type=3 #2333
+2026/12/22-13:20:58.747 7ac Compacting 1@0 + 2@1 files
+2026/12/22-13:20:58.772 7ac Generated table #2338@0: 539 keys, 2116040 bytes
+2026/12/22-13:20:58.777 7ac Generated table #2339@0: 598 keys, 371796 bytes
+2026/12/22-13:20:58.777 7ac Compacted 1@0 + 2@1 files => 2487836 bytes
+2026/12/22-13:20:58.778 7ac compacted to: files[ 0 2 0 0 0 0 0 ]
+2026/12/22-13:20:58.778 7ac Delete type=2 #2327
+2026/12/22-13:20:58.778 7ac Delete type=2 #2328
+2026/12/22-13:20:58.778 7ac Delete type=2 #2336
+2026/12/22-16:55:24.834 7ac Level-0 table #2341: started
+2026/12/22-16:55:24.849 7ac Level-0 table #2341: 1483375 bytes OK
+2026/12/22-16:55:24.849 7ac Delete type=0 #2337
+2026/12/22-16:58:00.482 7ac Compacting 1@0 + 2@1 files
+2026/12/22-16:58:00.509 7ac Generated table #2342@0: 531 keys, 2117226 bytes
+2026/12/22-16:58:00.515 7ac Generated table #2343@0: 615 keys, 419433 bytes
+2026/12/22-16:58:00.515 7ac Compacted 1@0 + 2@1 files => 2536659 bytes
+2026/12/22-16:58:00.515 7ac compacted to: files[ 0 2 0 0 0 0 0 ]
+2026/12/22-16:58:00.515 7ac Delete type=2 #2338
+2026/12/22-16:58:00.516 7ac Delete type=2 #2339
+2026/12/22-16:58:00.516 7ac Delete type=2 #2341
+2026/12/22-18:39:18.537 7ac Level-0 table #2345: started
+2026/12/22-18:39:18.550 7ac Level-0 table #2345: 1165208 bytes OK
+2026/12/22-18:39:18.551 7ac Delete type=0 #2340
+2026/12/22-18:39:36.802 7ac Compacting 1@0 + 2@1 files
+2026/12/22-18:39:36.834 7ac Generated table #2346@0: 526 keys, 2116810 bytes
+2026/12/22-18:39:36.842 7ac Generated table #2347@0: 628 keys, 454343 bytes
+2026/12/22-18:39:36.842 7ac Compacted 1@0 + 2@1 files => 2571153 bytes
+2026/12/22-18:39:36.842 7ac compacted to: files[ 0 2 0 0 0 0 0 ]
+2026/12/22-18:39:36.842 7ac Delete type=2 #2342
+2026/12/22-18:39:36.843 7ac Delete type=2 #2343
+2026/12/22-18:39:36.843 7ac Delete type=2 #2345
